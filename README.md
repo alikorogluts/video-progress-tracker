@@ -1,6 +1,16 @@
-# Video viewing tracker
+# Video Progress Tracker
 
 A PHP application for browsing videos, separating watched and unwatched entries and saving viewing reports.
+
+## Interface previews
+
+Browser captures of the application's original HTML and CSS. The home page is rendered unchanged, and the login form shows the original GET markup. PHP, MySQL and report submission were not exercised by these static previews.
+
+| Sign in | Home screen |
+| --- | --- |
+| [![Sign-in form](docs/screenshots/login.jpg)](docs/screenshots/login.jpg) | [![Video navigation](docs/screenshots/home.jpg)](docs/screenshots/home.jpg) |
+
+**Historical project:** The original demo login does not establish a server-side authenticated session. Keep the application in an isolated local environment until authentication, authorization and database configuration are redesigned.
 
 ## Before running
 
